@@ -1,0 +1,7 @@
+1.000000 3.500000 true
+[apple, fig, pear] 1 -1
+[1, 9, 2, 5] 17 [1, 9]
+0 1 2 17
+x 0 9 8
+true false 8 10
+Runtime error: assertion failed: boom

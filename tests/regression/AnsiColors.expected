@@ -1,0 +1,11 @@
+ok ESC three ways
+ok CSI
+ok foreground red
+ok foreground bright
+ok background blue
+ok bold
+ok reset
+ok 256 colour
+ok multiple sequences in one output
+ok sequence count
+[1m[31mError[0m: [44m[93mwarn[0m

@@ -1,0 +1,4 @@
+{"name":"Ana \"A\"","hp":90,"score":12.5,"alive":true,"pos":{"x":1.5,"y":2},"tags":[0,7,0],"item":{"name":"sword","qty":2,"next":null}}
+Ana "A" 90 1.500000 7 sword
+68
+Ana "A" 12.500000 true 2

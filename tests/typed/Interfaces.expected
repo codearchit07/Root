@@ -1,0 +1,5 @@
+cube 24 32
+3.000000 3.000000
+8
+17460708985056
+Runtime error: unset reference (an object array element that was never assigned)

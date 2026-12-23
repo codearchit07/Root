@@ -1,0 +1,9 @@
+5
+1.500000
+3 true 0
+x
+yA
+-200.000000
+false
+{"a":1.500000,"b":[true,null,"x\nyA"],"c":{"d":-200.000000}}
+parse error caught

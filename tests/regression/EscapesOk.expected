@@ -1,0 +1,16 @@
+ok esc length
+ok esc code
+ok hexA
+ok unicode esc
+ok char esc
+ok char A
+ok lower/upper hex
+ok exactly two digits
+ok exactly four digits
+ok latin1 as utf8
+ok interpolated
+ok classic escapes
+ok b f v a
+ok char classic
+ok unknown escape unchanged
+ok no double decoding
